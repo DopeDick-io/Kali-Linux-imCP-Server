@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kali-security-testing": {
+      "command": "python3",
+      "args": [
+        "src/kali_security_mcp.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
